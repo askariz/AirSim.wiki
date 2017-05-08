@@ -6,7 +6,8 @@ Then I arm the drone and takeoff, then I executed this command:
 
 `Moveonpath -path 0,-256,-2,126,-256,-2,126,0,-2,-5,0,-2 -velocity 10 -lookahead 10`
 
-Here's the result:
+Here's the result, see [demo video](https://youtu.be/9CkHgC0a2Xs):
 
-[![Watch the video](https://i.ytimg.com/vi/9CkHgC0a2Xs/hq720.jpg)](https://youtu.be/9CkHgC0a2Xs)
+[![Watch the video](images\moveOnPath.jpg)](https://youtu.be/9CkHgC0a2Xs)
+
 
