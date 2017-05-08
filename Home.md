@@ -4,6 +4,6 @@ This wiki provides non-essential information about AirSim, current status, and i
 
 Here's some fun things we've done recently:
 
-- [Building a hexacopter](https://github.com/Microsoft/AirSim/blob/master/docs/hexacopter.md)
+- [Building a hexacopter](https://github.com/Microsoft/AirSim/wiki/hexacopter)
 - [moveOnPath demo](https://github.com/Microsoft/AirSim/wiki/moveOnPath-demo)
 
