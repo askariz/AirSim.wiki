@@ -123,7 +123,7 @@ Lastly, for rendering we need a nice 3d model for a hexacopter.  Udeshaya Wadhwa
 ![hexacopter](images/Hexacopter.jpg)
 
 So I took this model, and separated the motors (so we could spin them)
-and these are [available here](images/DJI S900.zip).  You can 
+and these are [available here](images/DJI%20S900.zip).  You can 
 [import these meshes into Unreal](https://docs.unrealengine.com/latest/INT/Engine/Content/Types/StaticMeshes/HowTo/Importing/index.html).
 I found for the Modular Neighborhood world I had to rotate x by 90 and scale down the model to about 20% of original size, changing the
 default material to a nice metallic gray, adding the separate spinnable motors as per the the Quadrocopter blueprint.  
@@ -139,6 +139,8 @@ Then I edited the SetupPropProtationMovement graph so that it connects the two n
 One tip there is that you can't copy/paste to get the "Rotation 4" node, you have to drag "Rotation 4" from the Components list and select 'get'
 then wire that up to the new Set Updated Cmponent box, and same for Prop 4 and Prop 5.
 
-All you have to do now is fly it!!  And yes, it works :-) 
+All you have to do now is fly it!!  And yes, it works :-)
+[Click here to see demo video](images/Hex.mp4).
 
-[![demo video](images/HexBlueprint.png)](images/Hex.mp4)
+![demo video](images/HexBlueprint.png)
+
