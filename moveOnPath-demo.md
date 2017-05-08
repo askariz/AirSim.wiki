@@ -8,6 +8,6 @@ Then I arm the drone and takeoff, then I executed this command:
 
 Here's the result, see [demo video](https://youtu.be/9CkHgC0a2Xs):
 
-[![Watch the video](images\moveOnPath.jpg)](https://youtu.be/9CkHgC0a2Xs)
+[![Watch the video](images/moveOnPath.jpg)](https://youtu.be/9CkHgC0a2Xs)
 
 
