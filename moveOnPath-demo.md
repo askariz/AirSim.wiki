@@ -4,7 +4,11 @@ I added a moveOnPath command to DroneShell which calls the DroneControlBase::mov
 
 Then I arm the drone and takeoff, then I executed this command:
 
-`Moveonpath -path 0,-256,-2,126,-256,-2,126,0,-2,-5,0,-2 -velocity 10 -lookahead 10`
+`Moveonpath -path 0,-256,-4,126,-256,-4,126,0,-4,-5,0,-4 -velocity 10 -lookahead 10`
+
+You can go faster if you set this PX4 parameter:
+
+`param set MPC_XY_VEL_MAX 20`
 
 Here's the result, see [demo video](https://youtu.be/9CkHgC0a2Xs):
 
