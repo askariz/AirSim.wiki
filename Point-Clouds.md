@@ -1,5 +1,3 @@
-## Point Clouds
-
 I added a new Python script [point_cloud.py](https://github.com/Microsoft/AirSim/blob/master/PythonClient/point_cloud.py) that shows how to convert the depth image returned from AirSim into a point cloud.
 
 The following depth image was captured using Modular Neighborhood environment:
