@@ -34,7 +34,8 @@ Assuming we start in the corner of the box, increment x by the stripe width, the
 
 Once we have this list of Vector3r objects, we can fly this path very simply with the following call:
 ```python
-result = self.client.moveOnPath(path, self.velocity, trip_time, DrivetrainType.ForwardOnly, YawMode(False,0), lookahead, 1)
+result = self.client.moveOnPath(path, self.velocity, trip_time, DrivetrainType.ForwardOnly, 
+                                YawMode(False,0), lookahead, 1)
 ```
 
 We can compute an appropriate trip_time timeout by dividing the distance of the path and the speed we are flying.
