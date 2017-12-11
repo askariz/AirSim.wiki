@@ -9,3 +9,5 @@ Here's some fun things we've done recently:
 - [Building point clouds](https://github.com/Microsoft/AirSim/wiki/Point-Clouds)
 - [Debugging attitude estimation](https://youtu.be/d_FyjKDWQfc)
 - [Intercepting Mavlink messages](https://github.com/Microsoft/AirSim/wiki/Intercepting-MavLink-messages)
+- [Implementing a Drone Survey script](Implementing-a-Drone-Survey-script)
+- [Rapid Descent on PX4 drones](Rapid-Descent-on-PX4-drones)
