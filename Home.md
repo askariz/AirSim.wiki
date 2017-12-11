@@ -4,10 +4,10 @@ This wiki provides non-essential information about AirSim, current status, and i
 
 Here's some fun things we've done recently:
 
-- [Building a hexacopter](https://github.com/Microsoft/AirSim/wiki/hexacopter)
-- [MoveOnPath demo](https://github.com/Microsoft/AirSim/wiki/moveOnPath-demo)
-- [Building point clouds](https://github.com/Microsoft/AirSim/wiki/Point-Clouds)
+- [Building a hexacopter](hexacopter)
+- [MoveOnPath demo](moveOnPath-demo)
+- [Building point clouds](Point-Clouds)
 - [Debugging attitude estimation](https://youtu.be/d_FyjKDWQfc)
-- [Intercepting Mavlink messages](https://github.com/Microsoft/AirSim/wiki/Intercepting-MavLink-messages)
+- [Intercepting Mavlink messages](Intercepting-MavLink-messages)
 - [Implementing a Drone Survey script](Implementing-a-Drone-Survey-script)
 - [Rapid Descent on PX4 drones](Rapid-Descent-on-PX4-drones)
