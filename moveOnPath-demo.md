@@ -9,6 +9,7 @@ Then I arm the drone and takeoff, then I executed this command:
 You can go faster if you set this PX4 parameter:
 
 ````
+param set SYS_MC_EST_GROUP 2
 param set MPC_XY_VEL_MAX 20
 param set MPC_XY_CRUISE 5
 param set COM_OBL_ACT 1
