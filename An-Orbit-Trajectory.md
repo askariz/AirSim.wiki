@@ -10,7 +10,7 @@ The demo video was created by running this command line:
 python orbit.py --radius 10 --altitude 5 --speed 1 --center "0,1" --iterations 1
 ```
 
-This flies a 10 meter radius orbit around the center location at (startpos + radius * [0,1]).  In other words, the center is located radius meters away in the direction of the provided center vector.  If you watch the flight using LogViewer you will see a nice circular pattern get traced out on the GPS map:
+This flies a 10 meter radius orbit around the center location at (startpos + radius * [0,1]), in other words, the center is located radius meters away in the direction of the provided center vector.  It also keeps the front facing camera on the drone always pointing at the center of the circle. If you watch the flight using LogViewer you will see a nice circular pattern get traced out on the GPS map:
 
 ![image](images/orbit.png)
 
