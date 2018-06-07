@@ -53,24 +53,33 @@ the "HIL" airframe type, select it and apply it to the PX4, after it reboots it 
 
 # Physics
 
-The physics is easy, all you need to do is specify this "Model" in your [settings json file](settings.md):
-```
-"Model": "Hexacopter",
-```
+The physics is easy, all you need to do is specify multirotor "Model" to "Hexacopter" in your [settings json file](https://github.com/Microsoft/AirSim/blob/master/docs/settings.md):
+
+	{
+	"SettingsVersion": 1.0,
+	"DefaultVehicleConfig": "PX4",
+	"SimMode": "Multirotor",
+	"PawnPaths": {
+		"DefaultCar": {"PawnBP":"/AirSim/VehicleAdv/SUV/SuvCarPawn"},
+		"DefaultQuadrotor": {"PawnBP":"/AirSim/Blueprints/BP_FlyingDJIS900.BP_FlyingDJIS900_C"}
+	  },
+	"PX4": {
+		"Model":"Hexacopter"
+	}
+
 
 But what does this do?  Internally this causes Px4MultiRotor.hpp to call setupFrameGenericHex() which calls initializeRotorHexX and that method does
 the following as per the [recommended motor arrangement](http://ardupilot.org/copter/docs/connect-escs-and-motors.html).
 
-````
-static void initializeRotorHexX(vector<RotorPose>& rotor_poses /* the result we are building */,
-    uint rotor_count /* must be 6 */,
-    real_T arm_lengths[],
-    real_T rotor_z /* z relative to center of gravity */)
-{
-    Vector3r unit_z(0, 0, -1);  //NED frame
-    if (rotor_count == 6) {
-        rotor_poses.clear();
-        /* Note: rotor_poses are built in this order: rotor 0 is CW
+	static void initializeRotorHexX(vector<RotorPose>& rotor_poses /* the result we are building */,
+	uint rotor_count /* must be 6 */,
+	real_T arm_lengths[],
+	real_T rotor_z /* z relative to center of gravity */)
+	{
+		Vector3r unit_z(0, 0, -1);  //NED frame
+		if (rotor_count == 6) {
+		    rotor_poses.clear();
+		    /* Note: rotor_poses are built in this order: rotor 0 is CW
 
             x-axis
           (2)    (4)
@@ -102,7 +111,6 @@ static void initializeRotorHexX(vector<RotorPose>& rotor_poses /* the result we 
     else
         throw std::invalid_argument("Rotor count other than 6 is not supported by this method!");
 }
-````
 
 Now the Vector3r parameters above may need some explanation.  The first motor labelled (0) above is on the y-axis, so it's
 vector is obvious `Vector3r(0, arm_lengths[0], rotor_z)` showing 0 on the x-axis and the arm length on the y-axis.  
@@ -125,10 +133,8 @@ Lastly, for rendering we need a nice 3d model for a hexacopter.  Udeshaya Wadhwa
 So I took this model, and separated the motors (so we could spin them)
 and these are [available here](images/DJI%20S900.zip).  You can 
 [import these meshes into Unreal](https://docs.unrealengine.com/latest/INT/Engine/Content/Types/StaticMeshes/HowTo/Importing/index.html).
-I found for the Modular Neighborhood world I had to rotate x by 90 and scale down the model to about 20% of original size, changing the
-default material to a nice metallic gray, adding the separate spinnable motors as per the the Quadrocopter blueprint.  
-
-What I did was copy and past the BP_FlyingPawn, calling it BP_FlyingHex then added 2 more props and 2 more rotations like this:
+Suggest that move the coordinate to the Center Point of the mesh . Here is[ good tool](http://www.meshlab.net/) to do that . We have add a buluprint name **BP_FlyingDJIS900**. You can just use this blueprint . If you want to create a new one by yourself .
+You can copy and past the BP_FlyingPawn, calling it BP_FlyingHex then added 2 more props and 2 more rotations like this:
 
 ![BP_FlyingHex.png](images/BP_FlyingHex.png)
 
